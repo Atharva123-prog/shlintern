@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pdf
+*.zip
+.gemini/
+.agents/
+.system_generated/
+scratch/
+task.md
+walkthrough.md
+implementation_plan.md
